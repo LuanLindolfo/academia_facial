@@ -1,0 +1,18 @@
+# Datasets e arquivos temporários
+dataset_faces/
+*.zip
+*.npz
+
+# Banco com vetores biométricos de alunos reais
+backend/academia.db
+
+# Ambiente Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Build do Flutter
+mobile_flutter/build/
+mobile_flutter/.dart_tool/
