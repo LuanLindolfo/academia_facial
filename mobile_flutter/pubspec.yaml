@@ -1,0 +1,15 @@
+name: academia_facial
+description: Reconhecimento facial para controle de entrada
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  image_picker: ^1.1.2
+
+flutter:
+  uses-material-design: true
